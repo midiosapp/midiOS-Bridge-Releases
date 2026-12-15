@@ -6,6 +6,15 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>midiOS Bridge</title>
         <item>
+            <title>2.7.13</title>
+            <pubDate>Tue, 15 Dec 2026 10:27:13 -0400</pubDate>
+            <sparkle:version>57</sparkle:version>
+            <sparkle:shortVersionString>2.7.13</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.6</sparkle:minimumSystemVersion>
+            <sparkle:releaseNotesLink sparkle:edSignature="7DHIWo0P6FNgfSnj8MnCCTeK86M7CWUerfKu/A3fCU273DXQN6VWeBnri6GVTZGY4nvoOHrT1SKPyZXMgVIyBA==" sparkle:length="686">https://midiosapp.github.io/midiOS-Bridge-Releases/updates/midiOS-Bridge-2.7.13-1.md</sparkle:releaseNotesLink>
+            <enclosure url="https://midiosapp.github.io/midiOS-Bridge-Releases/updates/midiOS-Bridge-2.7.13-1.zip" length="7177099" type="application/octet-stream" sparkle:edSignature="pad4wa8I3BpTyAgQ3eEEqziMtVj8Dxb1fUliDPqZBONLuwdlWPKD+5lwbW+Or5DjoMcYP7ll++zrkkZGnFCgAg=="/>
+        </item>
+        <item>
             <title>2.7.8</title>
             <pubDate>Thu, 03 Dec 2026 12:08:40 -0400</pubDate>
             <sparkle:version>56</sparkle:version>
@@ -71,6 +80,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: vxac+9tTcTQVoisEezjLyA0mX6Bpd4WhnXi03Bk/KDThMiX3QbxS1BRjKoUp8NWOoG5FflHiCT84CGcGIiKAAQ==
-length: 6647
+edSignature: N6V+hjaBtFJJxJRPhurfJNMuhxon1jv1Lub/rOQgHcCIT+IJa3PWia5aGNd/2YOc4P0sfX00f8qIiv9MKKQ+CQ==
+length: 7538
 -->
